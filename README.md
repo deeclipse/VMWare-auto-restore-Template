@@ -1,0 +1,1 @@
+# VMWare-auto-restore-Template
